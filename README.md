@@ -6,8 +6,8 @@ This project is for my personal learning purpose of `Python` with `Pygame`, `PyI
 
 If you have any improvement suggestions for this project, feel free to make comments. 🙋‍♂️
 
-![img](https://github.com/RedCarpG/DOCS/blob/main/bebarball/BeBarBall.png?raw=true)
-![img](https://github.com/RedCarpG/DOCS/blob/main/bebarball/BeBarBall_restart.png?raw=true)
+![img](https://raw.githubusercontent.com/RedCarpG/assets/main/bebarball/BeBarBall.png)
+![img](https://raw.githubusercontent.com/RedCarpG/assets/main/bebarball/BeBarBall_restart.png)
 
 ### 🗝️ Requirements
 
